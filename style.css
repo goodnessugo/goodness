@@ -460,6 +460,7 @@ textarea {
 /* Impact */
 .impact {
   background: #e8e2d5;
+  width: 100vw;
 }
 .impact-grid {
   display: grid;
