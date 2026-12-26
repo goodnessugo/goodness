@@ -227,8 +227,8 @@ textarea {
   min-height: 550px;
   background:
     linear-gradient(145deg, rgba(16, 26, 24, 0.08), rgba(16, 26, 24, 0.55)),
-    url("./images/goodness2.png")
-      center/cover;
+    url("./images/goodness3.png")
+      top/cover;
   /* background:
     linear-gradient(145deg, rgba(16, 26, 24, 0.08), rgba(16, 26, 24, 0.55)),
     url("https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1000&q=85")
