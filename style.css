@@ -488,7 +488,7 @@ padding: 10px;
 .impact-copy p {
   color: #626e66;
  
-  width: 100%;
+  
   
 }
 .impact-stats {
@@ -499,7 +499,7 @@ padding: 10px;
 }
 .impact-stats strong {
   display: block;
-  font: 800 1.7rem var(--head);
+  font: 800 1.2rem var(--head);
   color: #98763d;
 }
 .impact-stats span {
