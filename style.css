@@ -460,11 +460,14 @@ textarea {
 /* Impact */
 .impact {
   background: #e8e2d5;
-  width: 100%;
+  /* background: #b11e1e; */
+padding: 10px;
+  
 }
 .impact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+ 
   gap: 65px;
   align-items: center;
 }
@@ -480,12 +483,17 @@ textarea {
   font: 800 clamp(2.4rem, 4vw, 4rem)/1.05 var(--head);
   letter-spacing: -0.06em;
   margin: 14px 0 20px;
+  
 }
 .impact-copy p {
   color: #626e66;
+ 
+  width: 100%;
+  
 }
 .impact-stats {
   display: flex;
+ 
   gap: 35px;
   margin: 28px 0;
 }
@@ -737,6 +745,7 @@ footer small {
   }
   .impact-copy {
     order: -1;
+    width: 100%;
   }
   .form-row {
     grid-template-columns: 1fr;
